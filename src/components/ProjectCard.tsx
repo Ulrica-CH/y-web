@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 interface ProjectProps {
   icon: string;
@@ -19,7 +19,7 @@ const ProjectCard: React.FC<ProjectProps> = ({
   responsibilities,
   description,
   demoUrl,
-  githubUrl
+  githubUrl,
 }) => {
   return (
     <div className="bg-gray-50 rounded-xl p-5 border border-gray-200 transition-all duration-300 hover:bg-white hover:-translate-y-1 hover:shadow-lg hover:border-indigo-500">
@@ -28,8 +28,10 @@ const ProjectCard: React.FC<ProjectProps> = ({
         <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white text-lg flex-shrink-0">
           <i className={icon}></i>
         </div>
-        <div className="flex-1 flex justify-between items-start gap-4">
-          <h3 className="text-lg font-semibold text-gray-800 leading-tight">{title}</h3>
+        <div className="flex-1 flex flex-col justify-between items-start gap-4">
+          <h3 className="text-lg font-semibold text-gray-800 leading-tight">
+            {title}
+          </h3>
           <div className="flex gap-2 flex-shrink-0">
             {demoUrl && (
               <a
@@ -86,7 +88,9 @@ const ProjectCard: React.FC<ProjectProps> = ({
           <ul className="space-y-1">
             {features.map((feature, index) => (
               <li key={index} className="text-sm text-gray-600 pl-4 relative">
-                <span className="absolute left-0 top-0 text-indigo-500 font-bold">•</span>
+                <span className="absolute left-0 top-0 text-indigo-500 font-bold">
+                  •
+                </span>
                 {feature}
               </li>
             ))}
@@ -102,7 +106,9 @@ const ProjectCard: React.FC<ProjectProps> = ({
           <ul className="space-y-1">
             {responsibilities.map((responsibility, index) => (
               <li key={index} className="text-sm text-gray-600 pl-4 relative">
-                <span className="absolute left-0 top-0 text-indigo-500 font-bold">•</span>
+                <span className="absolute left-0 top-0 text-indigo-500 font-bold">
+                  •
+                </span>
                 {responsibility}
               </li>
             ))}
@@ -122,4 +128,4 @@ const ProjectCard: React.FC<ProjectProps> = ({
   );
 };
 
-export default ProjectCard; 
+export default ProjectCard;

@@ -28,10 +28,10 @@ const ProfileCard: React.FC<ProfileCardProps> = ({ name, title, description, ava
         </div>
         
         {/* 姓名 */}
-        <h1 className="mb-2 text-2xl font-bold">{name}</h1>
+        {/* <h1 className="mb-2 text-2xl font-bold">{name}</h1> */}
         
         {/* 职位 */}
-        <p className="mb-3 text-sm text-white/90">{title}</p>
+        <p className="mb-3 text-sm text-white/90">{name} ｜ {title}</p>
         
         {/* 描述 */}
         <p className="text-sm text-white/80 leading-relaxed">{description}</p>

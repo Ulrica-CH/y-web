@@ -17,7 +17,7 @@ const InfoCard: React.FC<InfoCardProps> = ({ icon, title, content }) => {
     return (
       <div>
         <p className="mb-3">{content.description}</p>
-        <ul className="mt-3 pl-5 text-gray-600 text-sm space-y-2">
+        <ul className="mt-3 text-gray-600 text-sm space-y-2">
           {content.items.map((item, index) => (
             <li key={index}>{item}</li>
           ))}

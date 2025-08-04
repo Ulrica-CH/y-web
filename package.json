@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy:r": "pnpm build && rsync -avz --delete -e 'ssh -i ~/.ssh/deploy_key_43' dist/ ubuntu@43.136.80.51:/home/ubuntu/y-web-nav/dist"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.11",
